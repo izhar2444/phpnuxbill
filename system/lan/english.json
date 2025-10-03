@@ -584,5 +584,9 @@
     "Continue_the_Voucher_creation_process_": "Continue the Voucher creation process?",
     "Generate": "Generate",
     "Create_Vouchers_Successfully": "Create Vouchers Successfully",
-    "Code": "Code"
+    "Code": "Code",
+    "Edit_Bandwidth": "Edit Bandwidth",
+    "Editing_Bandwidth_will_not_automatically_update_the_package__you_need_to_edit_the_package_then_save_again": "Editing Bandwidth will not automatically update the package, you need to edit the package then save again",
+    "Continue_the_Bandwidth_change_process_": "Continue the Bandwidth change process?",
+    "Save_Change": "Save Change"
 }
